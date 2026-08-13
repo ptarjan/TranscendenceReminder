@@ -7,8 +7,12 @@ local readyCheckActive = false
 local function HasTranscendence()
     -- 12.1: aura APIs hard-error while auras are secret (combat/encounters).
     -- Treat unreadable as "has it" so the banner never nags mid-fight.
-    local ok, aura = pcall(AuraUtil.FindAuraByName, "Transcendence", "player")
-    return not ok or aura
+    -- The ~= nil coercion must happen inside the pcall: if the API returns a
+    -- secret aura instead of erroring, boolean-testing it outside would throw.
+    local ok, has = pcall(function()
+        return AuraUtil.FindAuraByName("Transcendence", "player") ~= nil
+    end)
+    return not ok or has
 end
 
 -- =====================================================
