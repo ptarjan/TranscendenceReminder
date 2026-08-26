@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.10
+- Fix: reading your Transcendence aura could error under WoW 12.x secret-value rules — the result is now safely coerced to a plain true/false
+- Fix: replaced WoW API calls that were deprecated in 12.x
+
 ## 1.0.9
 - Ready for WoW 12.1.0
 - The Transcendence check can no longer fail during fights on 12.1, where buff information is sometimes hidden from addons — the reminder stays quiet until it can see your buffs again
