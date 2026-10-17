@@ -1,4 +1,4 @@
-## Interface: 120007, 120100
+## Interface: 120105
 ## Title: Transcendence Reminder
 ## IconTexture: Interface\Icons\Monk_Ability_Transcendence
 ## Author: ptarjan
