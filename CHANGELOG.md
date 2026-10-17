@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.11
+- Update Interface to 120105 for patch 12.1.5
+
 ## 1.0.10
 - Fix: reading your Transcendence aura could error under WoW 12.x secret-value rules — the result is now safely coerced to a plain true/false
 - Fix: replaced WoW API calls that were deprecated in 12.x
